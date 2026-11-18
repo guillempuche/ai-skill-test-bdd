@@ -1,6 +1,6 @@
 # ai-skill-test-bdd
 
-Generate BDD-style tests with GIVEN/WHEN/THEN comments that check behavior through inputs and observable outputs, never implementation details — unit, integration, or visual, for frontend, backend, or scripts. Use when asked to write or add tests for a file, module, endpoint, or script.
+Generate BDD-style tests with GIVEN/WHEN/THEN comments that check behavior through inputs and observable outputs, never implementation details — unit, integration, browser, or visual, for frontend, backend, or scripts. Use when asked to write or add tests for a file, module, endpoint, or script.
 
 ## Install
 

@@ -1,7 +1,7 @@
 {
   "name": "test-bdd",
-  "version": "1.4.0",
-  "description": "Generate BDD-style tests with GIVEN/WHEN/THEN comments that check behavior through inputs and observable outputs, never implementation details — unit, integration, or visual, for frontend, backend, or scripts. Use when asked to write or add tests for a file, module, endpoint, or script.",
+  "version": "1.5.0",
+  "description": "Generate BDD-style tests with GIVEN/WHEN/THEN comments that check behavior through inputs and observable outputs, never implementation details — unit, integration, browser, or visual, for frontend, backend, or scripts. Use when asked to write or add tests for a file, module, endpoint, or script.",
   "author": {
     "name": "guillempuche",
     "url": "https://github.com/guillempuche"
