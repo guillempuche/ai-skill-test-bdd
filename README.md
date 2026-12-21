@@ -22,11 +22,7 @@ codex plugin add test-bdd@ai-skill-test-bdd
 ### Claude Code
 
 ```bash
-# Add marketplace (uses repo slug)
-/plugin marketplace add guillempuche/ai-skill-test-bdd
-
-# Install plugin (plugin name is topic-only)
-/plugin install test-bdd@guillempuche-ai-skill-test-bdd
+/plugin install test-bdd --marketplace guillempuche/ai-skill-test-bdd
 ```
 
 ### Gemini CLI
