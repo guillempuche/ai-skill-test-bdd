@@ -1,0 +1,17 @@
+{
+  "skills": [
+    {
+      "name": "test-bdd",
+      "version": "88abd7818624",
+      "files": [
+        "SKILL.md",
+        "references/backend-and-scripts.md",
+        "references/browser.md",
+        "references/case-list.md",
+        "references/examples.md",
+        "references/patterns.md",
+        "references/visual.md"
+      ]
+    }
+  ]
+}
